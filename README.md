@@ -1,7 +1,7 @@
 <p align="center"><a href="https://llamalab.com/automate/community/flows/51118"><img src="/assets/images/infinity.png" alt="Public domain logo" width="15%" align="middle"/></a></p>
 
 # <div align="middle"><a href="https://llamalab.com/automate/community/flows/51118">Shizuku Keeper</a></div>
-<p align="center">Expose ADB in TCP/IP mode to run Shizuku or standalone ADB continuously with only a brief Wi-Fi connection on boot in Automate Premium (< $10).</p>
+<p align="center">Expose ADB in TCP/IP mode to run Shizuku or standalone ADB continuously with only a brief Wi-Fi connection on boot in Automate Premium (< $10 IAP).</p>
 
 <table style="border: none; border-collapse: collapse;"><tr>
 <td style="border: none;"><img src="/assets/images/shizuku_started_boot.png" alt="Shizuku started on boot via USB debugging" width="100%"/></td>
