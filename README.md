@@ -39,4 +39,4 @@ Expose ADB in TCP/IP mode to run Shizuku or standalone ADB continuously with jus
 
 <p align="center"><a href="https://sourceforge.net/p/shizuku-keeper/"><img alt="Shizuku-Keeper on Sourceforge.net" src="https://sourceforge.net/sflogo.php?type=17&amp;group_id=3933197" width=180></a></p>
 
-[^1]:  <$10 in-app purchase unlocks all flows over 30 blocks (Shizuku Keeper > 300 blocks)
+[^1]:  An in-app purchase of less than $10 unlocks all flows over 30 blocks (Shizuku Keeper contains more than 300 blocks).
