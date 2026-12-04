@@ -3,7 +3,7 @@
 # <div align="middle"><a href="https://llamalab.com/automate/community/flows/51118">Shizuku Keeper</a></div>
 <div align="center">
 
-Expose ADB over TCP/IP to keep Shizuku or standalone ADB available after a brief Wi-Fi connection at boot using Automate Premium.[^1].
+Expose ADB over TCP/IP, keeping Shizuku or standalone ADB running persistently after a brief Wi-Fi connection on boot using Automate Premium[^1].
 
 </div>
 
