@@ -17,7 +17,7 @@ Expose ADB over TCP/IP, keeping Shizuku or standalone ADB running persistently a
 ### <div style="text-align: center;" align="middle">[Shizuku Keeper ♾️ Lite](https://llamalab.com/automate/community/flows/51012)</div>  
 <p align="center">Check and automatically restart Shizuku or ADB at regular intervals via wireless debugging with</br>Automate&nbsp;free.</p>
 
-### <div style="text-align: center;" align="middle">[Better ⚡︎hizuku ⚡︎tarter](https://llamalab.com/automate/community/flows/50863)</div>
+### <div style="text-align: center;" align="middle">[Better Shizuku ⚡︎tarter](https://llamalab.com/automate/community/flows/50863)</div>
 <p align="center">Check and automatically restart Shizuku or ADB on key events via wireless debugging with</br>Automate&nbsp;free.</p>
 
 ### <div style="text-align: center;" align="middle">Dependencies</div>
