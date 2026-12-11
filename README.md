@@ -14,17 +14,17 @@ Expose ADB over TCP/IP, keeping Shizuku or standalone ADB running persistently a
 <tr><th colspan="2"><sup><a href="https://photos.app.goo.gl/ok3iGXgDfVjxmmwm6">more images</a></sup></th></tr>
 </table>
 
-### <div style="text-align: center;" align="middle">[Shizuku Keeper ♾️ Lite](https://llamalab.com/automate/community/flows/51012)</div>  
+### <div style="text-align: center;" align="middle">[Shizuku Keeper Lite](https://llamalab.com/automate/community/flows/51012)</div>  
 <p align="center">Check and automatically restart Shizuku or ADB at regular intervals via wireless debugging with</br>Automate&nbsp;free.</p>
 
-### <div style="text-align: center;" align="middle">[Better Shizuku Starter ⚡](https://llamalab.com/automate/community/flows/50863)</div>
+### <div style="text-align: center;" align="middle">[Better Shizuku Starter](https://llamalab.com/automate/community/flows/50863)</div>
 <p align="center">Check and automatically restart Shizuku or ADB on key events via wireless debugging with</br>Automate&nbsp;free.</p>
 
 ### <div style="text-align: center;" align="middle">Dependencies</div>
 <div align="center">
-  <a href="https://llamalab.com/automate">Automate</a> by LlamaLab<br>
+  <a href="https://llamalab.com/automate">Automate</a> 1.54+ by LlamaLab<br>
   
-  <a href="https://shizuku.rikka.app">Shizuku</a> by RikkaApps[^2]
+  <a href="https://shizuku.rikka.app">Shizuku</a> 13.6+ by RikkaApps[^2]
   
 </div>
 
