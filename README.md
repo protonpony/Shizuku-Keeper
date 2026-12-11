@@ -42,4 +42,4 @@ Expose ADB over TCP/IP, keeping Shizuku or standalone ADB running persistently a
 <p align="center"><a href="https://sourceforge.net/p/shizuku-keeper/"><img alt="Shizuku-Keeper on Sourceforge.net" src="https://sourceforge.net/sflogo.php?type=17&amp;group_id=3933197" width=180></a></p>
 
 [^1]:  An in-app purchase of less than $10 unlocks all flows over 30 blocks (Shizuku Keeper contains more than 300 blocks).
-[^2]:  Also compatible with most Shizuku forks sharing the same package name (`moe.shizuku.privileged.api`).
+[^2]:  Flows also compatible with Shizuku forks sharing the same package name (`moe.shizuku.privileged.api`).
