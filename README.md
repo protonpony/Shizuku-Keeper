@@ -21,10 +21,12 @@ Expose ADB over TCP/IP, keeping Shizuku or standalone ADB running persistently a
 <p align="center">Check and automatically restart Shizuku or ADB on key events via wireless debugging with</br>Automate&nbsp;free.</p>
 
 ### <div style="text-align: center;" align="middle">Dependencies</div>
-<p align="center">
+<div align="center">
   <a href="https://llamalab.com/automate">Automate</a> by LlamaLab<br>
-  <a href="https://shizuku.rikka.app">Shizuku</a> by RikkaApps
-</p>
+  
+  <a href="https://shizuku.rikka.app">Shizuku</a> by RikkaApps[^2]
+  
+</div>
 
 ### <div style="text-align: center;" align="middle">Acknowledgments</div>
 <p align="center">
@@ -40,3 +42,4 @@ Expose ADB over TCP/IP, keeping Shizuku or standalone ADB running persistently a
 <p align="center"><a href="https://sourceforge.net/p/shizuku-keeper/"><img alt="Shizuku-Keeper on Sourceforge.net" src="https://sourceforge.net/sflogo.php?type=17&amp;group_id=3933197" width=180></a></p>
 
 [^1]:  An in-app purchase of less than $10 unlocks all flows over 30 blocks (Shizuku Keeper contains more than 300 blocks).
+[^2]:  Also compatible with most Shizuku forks sharing the same package name (`moe.shizuku.privileged.api`).
