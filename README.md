@@ -1,4 +1,4 @@
-<p align="center"><a href="https://llamalab.com/automate/community/flows/51118"><img src="/assets/images/3d_infinity_logo_512_transparent_v2.webp" alt="Shizuku Keeper logo © 2027 Adam Peek" width="140px" align="middle"/></a></p>
+<p align="center"><a href="https://llamalab.com/automate/community/flows/51118"><img src="/assets/images/3d_infinity_logo_512_transparent_v2.webp" alt="Shizuku Keeper logo © 2027 Adam Peek" width="130px" align="middle"/></a></p>
 
 # <div align="middle"><a href="https://llamalab.com/automate/community/flows/51118">Shizuku Keeper</a></div>
 <div align="center">
@@ -42,4 +42,4 @@ Expose ADB over TCP/IP, keeping Shizuku or standalone ADB running persistently a
 <p align="center"><a href="https://sourceforge.net/p/shizuku-keeper/"><img alt="Shizuku-Keeper on Sourceforge.net" src="https://sourceforge.net/sflogo.php?type=17&amp;group_id=3933197" width=180></a></p>
 
 [^1]:  An in-app purchase under $10 unlocks all flows over 30 blocks (Shizuku Keeper uses 300+ blocks)
-[^2]:  All flows compatible with Shizuku forks preserving the original package name (`moe.shizuku.privileged.api`)
+[^2]:  All 3 flows are compatible with Shizuku forks preserving the original package name (`moe.shizuku.privileged.api`)
