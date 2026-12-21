@@ -1,4 +1,4 @@
-<p align="center"><a href="https://llamalab.com/automate/community/flows/51118"><img src="/assets/images/3d_infinity_logo_512_transparent_v2.webp" alt="Shizuku Keeper logo © 2027 Adam Peek" width="130px" align="middle"/></a></p>
+<p align="center"><a href="https://llamalab.com/automate/community/flows/51118"><img src="/assets/images/3d_infinity_logo_512_transparent_v2.webp" alt="Shizuku Keeper logo © 2027 Adam Peek" width="120px" align="middle"/></a></p>
 
 # <div align="middle"><a href="https://llamalab.com/automate/community/flows/51118">Shizuku Keeper</a></div>
 <div align="center">
